@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <img src="assets/logo.png" class="logo" alt="Logo">
+        <h1>AI Resume Analyzer</h1>
+    </header>
+
+    <main class="container">
+
+        <section class="upload-box">
+            <h2>Upload Resume</h2>
+            <input type="file" id="resumeInput">
+            <button onclick="uploadResume()">Analyze Resume</button>
+        </section>
+
+        <section class="results-box">
+            <h2>Results</h2>
+            <pre id="resultsOutput">Upload a resume to see the analysis...</pre>
+        </section>
+
+    </main>
+
+    <script src="scripts/api.js"></script>
+    <script src="scripts/parser.js"></script>
+    <script src="scripts/scorer.js"></script>
+    <script src="scripts/ui.js"></script>
+    <script src="scripts/app.js"></script>
+
+</body>
+</html>
